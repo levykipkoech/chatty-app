@@ -16,7 +16,7 @@ export default function SettingsPage() {
   const { theme, setTheme } = useThemeStore();
   return (
     <div className="h-auto container mx-auto px-4 pt-20 max-w-5xl">
-      <button className="btn btn-primary">Test Button</button>
+   
 
       <div className="space-y-6">
         <div className="flex flex-col gap-1">
